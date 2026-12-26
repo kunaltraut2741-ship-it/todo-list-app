@@ -1,0 +1,10 @@
+body{font-family:Arial;background:#FFF8E7;display:flex;justify-content:center;padding:40px}
+.box{background:white;width:400px;padding:30px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+h1{text-align:center}
+.row{display:flex;gap:10px}
+input{flex:1;padding:12px;border:2px solid #D4AF37;border-radius:10px}
+button{background:black;color:#D4AF37;border:none;padding:12px 20px;border-radius:10px;cursor:pointer;font-weight:bold}
+li{display:flex;justify-content:space-between;align-items:center;background:#FFF8E7;margin-top:12px;padding:12px;border-radius:10px;list-style:none}
+ul{padding:0}
+.done{text-decoration:line-through;opacity:.5}
+.small{padding:6px 10px;margin-left:5px}
